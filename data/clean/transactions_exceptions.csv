@@ -1,0 +1,11 @@
+transaction_id,transaction_date,product_id,product_name,quantity,unit_price,exception_reason
+T0009,2025-05-15,P009,Pasta,0,2.4,"quantity is missing, non-integer, zero, or negative"
+T0017,,P001,Bread,1,2.5,invalid or missing transaction_date
+T0020,2025-03-15,P999,Rice,1,4.0,product_id not found in catalog
+T0050,2025-05-05,P007,Bananas,-1,2.2,"quantity is missing, non-integer, zero, or negative"
+T0106,,P009,Pasta,2,2.4,invalid or missing transaction_date
+T0118,2025-03-27,P005,Cheese,0,4.5,"quantity is missing, non-integer, zero, or negative"
+T0145,2025-02-03,P000,Cheese,3,4.5,product_id not found in catalog
+T0207,2025-05-24,P004,Butter,-2,2.9,"quantity is missing, non-integer, zero, or negative"
+T0230,,P015,Cereal,1,4.7,invalid or missing transaction_date
+T0253,2025-01-04,P888,Chips,3,2.7,product_id not found in catalog

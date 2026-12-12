@@ -1,0 +1,21 @@
+product_name,category,units_sold,sales_value,volume_segment
+Tomatoes,Produce,322,901.6,High volume
+Milk,Dairy,315,567.0,High volume
+Bananas,Produce,302,664.4,High volume
+Bread,Bakery,299,747.5,High volume
+Chips,Snacks,231,623.7,High volume
+Pasta,Pantry,218,523.2,High volume
+Cheese,Dairy,213,958.5,High volume
+Orange Juice,Beverages,205,779.0,High volume
+Yogurt,Dairy,201,241.2,High volume
+Chocolate,Snacks,201,422.1,High volume
+Eggs,Dairy,198,633.6,High volume
+Apples,Produce,194,582.0,High volume
+Cereal,Breakfast,191,897.7,High volume
+Potatoes,Produce,183,622.2,High volume
+Coffee,Beverages,166,1079.0,High volume
+Pasta Sauce,Pantry,161,579.6,High volume
+Butter,Dairy,127,368.3,High volume
+Chicken,Meat,111,943.5,High volume
+Tea,Beverages,103,432.6,High volume
+Rice,Pantry,98,392.0,Medium volume

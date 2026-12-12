@@ -1,0 +1,11 @@
+product_id,product_name,units_sold,baskets,sales_value
+P008,Tomatoes,322,161,901.6
+P002,Milk,315,158,567.0
+P007,Bananas,302,149,664.4
+P001,Bread,299,146,747.5
+P019,Chips,231,110,623.7
+P009,Pasta,218,107,523.2
+P005,Cheese,213,106,958.5
+P014,Orange Juice,205,105,779.0
+P020,Chocolate,201,94,422.1
+P016,Yogurt,201,101,241.2

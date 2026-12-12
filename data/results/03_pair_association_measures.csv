@@ -1,0 +1,51 @@
+product_a,product_b,pair_baskets,support,confidence_a_to_b,lift
+Orange Juice,Chips,61,0.122,0.581,2.6407
+Apples,Potatoes,45,0.09,0.4787,2.3936
+Orange Juice,Chocolate,47,0.094,0.4476,2.381
+Chips,Chocolate,49,0.098,0.4455,2.3694
+Butter,Rice,14,0.028,0.25,2.3148
+Cheese,Pasta Sauce,42,0.084,0.3962,2.3036
+Cheese,Pasta,52,0.104,0.4906,2.2924
+Pasta,Pasta Sauce,42,0.084,0.3925,2.2821
+Eggs,Coffee,36,0.072,0.3789,2.1053
+Bread,Pasta Sauce,52,0.104,0.3562,2.0707
+Eggs,Cereal,40,0.08,0.4211,2.064
+Coffee,Cereal,35,0.07,0.3889,1.9063
+Rice,Tea,10,0.02,0.1852,1.8519
+Bananas,Chocolate,51,0.102,0.3423,1.8206
+Bread,Cheese,56,0.112,0.3836,1.8093
+Bananas,Chips,58,0.116,0.3893,1.7694
+Bananas,Orange Juice,53,0.106,0.3557,1.6938
+Eggs,Yogurt,31,0.062,0.3263,1.6154
+Cheese,Tomatoes,55,0.11,0.5189,1.6114
+Milk,Yogurt,51,0.102,0.3228,1.5979
+Coffee,Yogurt,29,0.058,0.3222,1.5952
+Apples,Bananas,44,0.088,0.4681,1.5708
+Cereal,Yogurt,32,0.064,0.3137,1.5531
+Milk,Cereal,49,0.098,0.3101,1.5202
+Bananas,Potatoes,45,0.09,0.302,1.5101
+Bread,Pasta,46,0.092,0.3151,1.4723
+Milk,Eggs,44,0.088,0.2785,1.4657
+Tomatoes,Pasta Sauce,40,0.08,0.2484,1.4445
+Butter,Tea,8,0.016,0.1429,1.4286
+Rice,Orange Juice,16,0.032,0.2963,1.4109
+Apples,Tomatoes,42,0.084,0.4468,1.3876
+Tea,Yogurt,14,0.028,0.28,1.3861
+Rice,Yogurt,15,0.03,0.2778,1.3751
+Tomatoes,Pasta,47,0.094,0.2919,1.3641
+Milk,Apples,40,0.08,0.2532,1.3466
+Milk,Coffee,38,0.076,0.2405,1.3361
+Tomatoes,Potatoes,43,0.086,0.2671,1.3354
+Milk,Potatoes,42,0.084,0.2658,1.3291
+Bread,Cereal,38,0.076,0.2603,1.2759
+Tea,Chips,14,0.028,0.28,1.2727
+Bread,Yogurt,37,0.074,0.2534,1.2546
+Butter,Potatoes,14,0.028,0.25,1.25
+Rice,Coffee,12,0.024,0.2222,1.2346
+Cheese,Tea,13,0.026,0.1226,1.2264
+Bread,Eggs,34,0.068,0.2329,1.2257
+Butter,Chicken,7,0.014,0.125,1.2255
+Orange Juice,Chicken,13,0.026,0.1238,1.2138
+Butter,Coffee,12,0.024,0.2143,1.1905
+Bread,Butter,19,0.038,0.1301,1.1619
+Tomatoes,Chicken,19,0.038,0.118,1.157

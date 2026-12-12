@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+P001,Bread,Bakery,2.50
+P002,Milk,Dairy,1.80
+P003,Eggs,Dairy,3.20
+P004,Butter,Dairy,2.90
+P005,Cheese,Dairy,4.50
+P006,Apples,Produce,3.00
+P007,Bananas,Produce,2.20
+P008,Tomatoes,Produce,2.80
+P009,Pasta,Pantry,2.40
+P010,Pasta Sauce,Pantry,3.60
+P011,Rice,Pantry,4.00
+P012,Coffee,Beverages,6.50
+P013,Tea,Beverages,4.20
+P014,Orange Juice,Beverages,3.80
+P015,Cereal,Breakfast,4.70
+P016,Yogurt,Dairy,1.20
+P017,Chicken,Meat,8.50
+P018,Potatoes,Produce,3.40
+P019,Chips,Snacks,2.70
+P020,Chocolate,Snacks,2.10

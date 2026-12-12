@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+catalog text normalization,Trim outer whitespace and collapse repeated spaces in product_name and category.,0
+duplicate catalog IDs,Keep the first catalog row per product_id; write duplicate catalog rows to the exceptions file.,0
+exact duplicate transaction rows,Keep the first identical transaction line; move repeated copies to the exceptions file.,8
+product-name whitespace,Trim outer whitespace and collapse repeated internal spaces.,4
+product-name standardization,"For known product IDs, replace blank or variant names with the canonical catalog product_name.",11
+missing product name,Fill from the catalog when product_id is known; otherwise preserve the row as an exception.,6
+unknown product ID,Keep the source row in the exceptions file because no catalog product can safely be assigned.,3
+invalid or missing transaction date,Parse as a date; preserve rows with invalid or missing dates in the exceptions file.,3
+invalid quantity,Require a positive whole-number quantity; preserve invalid rows in the exceptions file.,4
+invalid unit price,Require a numeric non-negative unit price; preserve invalid rows in the exceptions file.,0
