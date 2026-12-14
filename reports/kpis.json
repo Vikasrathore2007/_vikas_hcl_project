@@ -1,38 +1,19 @@
 {
-  "dataset": "Synthetic retail market basket dataset",
-  "assumptions": [
-    "One unique transaction_id is one basket.",
-    "Revenue is quantity multiplied by transaction-line unit_price.",
-    "The source data has no region field; regional analysis is unavailable."
-  ],
-  "transaction_line_count": 2015,
+  "clean_transaction_lines": 2015,
   "basket_count": 500,
-  "distinct_product_count": 20,
+  "product_count": 20,
   "units_sold": 4039,
   "revenue": 12958.7,
   "average_basket_value": 25.92,
   "average_units_per_basket": 8.08,
-  "top_product_by_basket_reach": {
-    "product_id": "P008",
-    "product_name": "Tomatoes",
+  "top_product": {
+    "name": "Tomatoes",
     "baskets": 161
   },
-  "top_category_by_revenue": {
-    "category": "Produce",
+  "top_category": {
+    "name": "Produce",
     "revenue": 2770.2
   },
   "highest_revenue_month": "2025-03",
-  "data_quality_rows_affected_by_issue": {
-    "catalog text normalization": 0,
-    "duplicate catalog IDs": 0,
-    "exact duplicate transaction rows": 8,
-    "product-name whitespace": 4,
-    "product-name standardization": 11,
-    "missing product name": 6,
-    "unknown product ID": 3,
-    "invalid or missing transaction date": 3,
-    "invalid quantity": 4,
-    "invalid unit price": 0
-  },
-  "region_analysis": null
+  "region_analysis": "Unavailable: no region column."
 }

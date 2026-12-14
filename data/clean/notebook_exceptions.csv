@@ -1,0 +1,11 @@
+transaction_id,transaction_date,product_id,product_name,quantity,unit_price,date_parsed,exception_reason
+T0009,2025-05-15,P009,Pasta,0,2.4,2025-05-15,invalid or unmapped required value; review source fields
+T0017,2025-02-30,P001,Bread,1,2.5,,invalid or unmapped required value; review source fields
+T0020,2025-03-15,P999,Rice,1,4.0,2025-03-15,invalid or unmapped required value; review source fields
+T0050,2025-05-05,P007,Bananas,-1,2.2,2025-05-05,invalid or unmapped required value; review source fields
+T0106,not-a-date,P009,Pasta,2,2.4,,invalid or unmapped required value; review source fields
+T0118,2025-03-27,P005,Cheese,0,4.5,2025-03-27,invalid or unmapped required value; review source fields
+T0145,2025-02-03,P000,Cheese,3,4.5,2025-02-03,invalid or unmapped required value; review source fields
+T0207,2025-05-24,P004,Butter,-2,2.9,2025-05-24,invalid or unmapped required value; review source fields
+T0230,,P015,Cereal,1,4.7,,invalid or unmapped required value; review source fields
+T0253,2025-01-04,P888,Chips,3,2.7,2025-01-04,invalid or unmapped required value; review source fields

@@ -1,0 +1,6 @@
+test_case,status,details
+no duplicate keys,PASS,"Product IDs, transaction dimension IDs, and transaction-product fact keys are unique."
+no missing required fields,PASS,Required columns exist and all required CSV values are populated.
+valid value ranges,PASS,"Quantities are positive whole numbers, prices are non-negative, and dates are valid ISO dates."
+Python total equals SQL total,PASS,Python CSV revenue=12958.70; SQLite fact_sales revenue=12958.70; difference=0.00.
+every fact row has matching dimensions,PASS,2015 fact rows checked; unmatched dimension rows=0; foreign-key violations=0; cleaned CSV rows=2015.

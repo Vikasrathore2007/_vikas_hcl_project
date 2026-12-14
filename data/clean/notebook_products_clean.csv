@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+P001,Bread,Bakery,2.5
+P002,Milk,Dairy,1.8
+P003,Eggs,Dairy,3.2
+P004,Butter,Dairy,2.9
+P005,Cheese,Dairy,4.5
+P006,Apples,Produce,3.0
+P007,Bananas,Produce,2.2
+P008,Tomatoes,Produce,2.8
+P009,Pasta,Pantry,2.4
+P010,Pasta Sauce,Pantry,3.6
+P011,Rice,Pantry,4.0
+P012,Coffee,Beverages,6.5
+P013,Tea,Beverages,4.2
+P014,Orange Juice,Beverages,3.8
+P015,Cereal,Breakfast,4.7
+P016,Yogurt,Dairy,1.2
+P017,Chicken,Meat,8.5
+P018,Potatoes,Produce,3.4
+P019,Chips,Snacks,2.7
+P020,Chocolate,Snacks,2.1
