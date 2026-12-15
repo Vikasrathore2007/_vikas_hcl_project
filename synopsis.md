@@ -1,5 +1,4 @@
 # Project Synopsis: Market Basket Analysis
-
 ## Problem
 Retailers record many customer transactions, but it can be difficult to see which products customers commonly buy together. This project will analyze transaction data to find frequent product combinations and useful associations. The results can help a retailer make better choices about product placement, promotions, and recommendations.
 

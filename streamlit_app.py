@@ -126,7 +126,7 @@ fig_month = px.line(
     monthly, x="month", y="revenue", markers=True,
     title="Monthly Revenue", labels={"month": "Month", "revenue": "Revenue"},
 )
-st.plotly_chart(fig_month, use_container_width=True)
+st.plotly_chart(fig_month, width="stretch")
 
 left, right = st.columns(2)
 with left:
@@ -135,7 +135,7 @@ with left:
         category_sales, x="revenue", y="category", orientation="h",
         title="Revenue by Category", labels={"category": "Category", "revenue": "Revenue"},
     )
-    st.plotly_chart(fig_category, use_container_width=True)
+    st.plotly_chart(fig_category, width="stretch")
 
 with right:
     top_products = (
@@ -145,12 +145,10 @@ with right:
     fig_products = px.bar(
         top_products, x="quantity", y="product_name", orientation="h",
         title="Top 10 Products by Units Sold", labels={"product_name": "Product", "quantity": "Units sold"},
-         )
-    st.plotly_chart(fig_products, use_container_width=True)
-   
+    )
+    st.plotly_chart(fig_products, width="stretch")
 
 st.caption(
     "All KPIs and charts update when the date, category, or product filters change. "
     "Basket value is calculated from the filtered product lines."
 )
-

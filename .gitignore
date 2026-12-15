@@ -1,0 +1,3 @@
+# Keep user-supplied customer data and private project folders out of Git.
+/supplementary_private/
+**/retail_customer_sales_dataset.csv

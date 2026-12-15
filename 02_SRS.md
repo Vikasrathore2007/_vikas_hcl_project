@@ -45,7 +45,7 @@ This specification is for the student developing the project and the instructor 
 | FR4 | The project shall group products by transaction ID to form baskets for analysis. | Must |
 | FR5 | The project shall calculate product frequencies and identify the most frequently purchased products. | Must |
 | FR6 | The project shall calculate frequent product combinations and report their support. | Must |
-| FR7 | The project shall generate association rules and calculate support, confidence, and lift for each reported rule. | Must |
+| FR7 | The project shall generate association rules and calculate support, confidence, and lift for each reported rule. | Mustz |
 | FR8 | The project shall allow the analyst to set and document minimum support and confidence thresholds used to generate rules. | Should |
 | FR9 | The project shall rank or filter association rules to help identify useful product associations. | Should |
 | FR10 | The project shall present key product frequencies, combinations, rule measures, and findings in a Power BI report. | Must |
